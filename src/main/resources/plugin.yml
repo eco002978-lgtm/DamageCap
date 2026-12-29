@@ -1,0 +1,15 @@
+name: DamageCap
+version: 1.0.0
+main: me.damagecap.DamageCapPlugin
+api-version: '26.3'
+commands:
+  damagecap:
+    description: Damage cap admin panel
+    usage: "/damagecap [reload | set <type> <amount> | toggle <type>]"
+    aliases: [dcap]
+    permission: damagecap.admin
+permissions:
+  damagecap.admin:
+    default: op
+  damagecap.bypass:
+    default: false
